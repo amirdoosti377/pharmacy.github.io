@@ -1,1 +1,1 @@
-if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/pharmacy-web/sw.js', { scope: '/pharmacy-web/' })})}
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/pharmacy.github.io/sw.js', { scope: '/pharmacy.github.io/' })})}
