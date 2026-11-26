@@ -1,0 +1,1 @@
+function e(e){return e.trim().toLowerCase().replace(/ي|ى/g,`ی`).replace(/ك/g,`ک`).replace(/[\s\u200c]+/g,``).replace(/[۰-۹]/g,e=>String(e.charCodeAt(0)-1776)).replace(/[٠-٩]/g,e=>String(e.charCodeAt(0)-1632))}export{e as t};
